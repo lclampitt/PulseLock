@@ -1,0 +1,39 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcscmblueprint
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# CocoaPods (if ever used)
+Pods/
+
+# Carthage (if ever used)
+Carthage/Build/
+
+# macOS
+.DS_Store
+
+# Claude Code (local agent state / worktrees)
+.claude/
+
+# Secrets / config — keep keys out of git
+*.xcconfig.local
+Secrets.plist
+.env
+.env.local
+
+# RevenueCat / Supabase keys should live in a gitignored config, never committed
